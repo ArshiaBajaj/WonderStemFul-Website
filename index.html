@@ -1,365 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WonderSTEMful — Inspiring the Next Generation of STEM Leaders</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WonderStemFul | Free STEM tutoring by students</title>
+  <meta name="description" content="WonderStemFul is a student-led nonprofit in Georgia offering free STEM tutoring and hands-on workshops for kids.">
+  <meta property="og:title" content="WonderStemFul | Free STEM tutoring by students">
+  <meta property="og:description" content="WonderStemFul is a student-led nonprofit in Georgia offering free STEM tutoring and hands-on workshops for kids.">
+  <meta property="og:image" content="https://wonderstemful.com/assets/img/bake-sale-booth.jpg">
+  <meta name="theme-color" content="#2A1650">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Kalam&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- ============================================ -->
-    <!-- LOADING SCREEN -->
-    <!-- ============================================ -->
-    <div id="loader" class="loader">
-        <div class="loader-content">
-            <div class="loader-logo">Wonder<span>STEM</span>ful</div>
-            <div class="loader-bar"><div class="loader-bar-fill"></div></div>
-        </div>
-    </div>
-
-    <!-- ============================================ -->
-    <!-- NAVIGATION -->
-    <!-- ============================================ -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo">Wonder<span>STEM</span>ful</a>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="tutoring.html">Tutoring</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="opportunities.html">Opportunities</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <!-- Hamburger Menu Button -->
-            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-            </button>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html"><img src="assets/img/logo.jpg" alt="" width="44" height="44">WonderStemFul</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="tutoring.html">Tutoring</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="opportunities.html">Volunteer</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-primary" href="tutoring.html">Get a tutor</a>
     </nav>
-
-    <!-- ============================================ -->
-    <!-- HERO SECTION -->
-    <!-- ============================================ -->
-    <section class="hero" id="hero">
-        <div class="hero-bg-shapes">
-            <div class="shape shape-1"></div>
-            <div class="shape shape-2"></div>
-            <div class="shape shape-3"></div>
-        </div>
-        <div class="hero-content">
-            <p class="hero-tag animate-fade-up">🚀 A Student-Led STEM Nonprofit</p>
-            <h1 class="hero-title animate-fade-up delay-1">
-                Inspiring the Next Generation of <span class="gradient-text">STEM Leaders</span>
-            </h1>
-            <p class="hero-subtitle animate-fade-up delay-2">
-                WonderSTEMful is dedicated to making STEM education accessible, exciting, and impactful for students everywhere. We believe every young mind deserves the chance to explore, create, and innovate.
-            </p>
-            <div class="hero-buttons animate-fade-up delay-3">
-                <a href="#programs" class="btn btn-primary">Explore Programs</a>
-                <a href="#get-involved" class="btn btn-outline">Get Involved</a>
-            </div>
-        </div>
-        <div class="hero-scroll-indicator">
-            <div class="scroll-arrow"></div>
-        </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!-- MISSION SECTION -->
-    <!-- ============================================ -->
-    <section class="section mission-section" id="mission">
-        <div class="container">
-            <div class="section-header scroll-animate">
-                <p class="section-tag">Our Mission</p>
-                <h2 class="section-title">STEM for <span class="gradient-text">Everyone</span></h2>
-            </div>
-            <div class="mission-grid">
-                <div class="mission-card scroll-animate">
-                    <div class="mission-icon">🔬</div>
-                    <h3>Accessible Education</h3>
-                    <p>We provide free STEM tutoring, workshops, and resources to students who need them most, breaking down barriers to quality education.</p>
-                </div>
-                <div class="mission-card scroll-animate">
-                    <div class="mission-icon">💡</div>
-                    <h3>Hands-On Learning</h3>
-                    <p>Our programs emphasize interactive, project-based learning that sparks curiosity and builds real-world problem-solving skills.</p>
-                </div>
-                <div class="mission-card scroll-animate">
-                    <div class="mission-icon">🌍</div>
-                    <h3>Community Impact</h3>
-                    <p>We partner with schools and community organizations to bring STEM opportunities directly to underserved communities.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!-- IMPACT STATS SECTION -->
-    <!-- ============================================ -->
-    <section class="section stats-section" id="impact">
-        <div class="container">
-            <div class="section-header scroll-animate">
-                <p class="section-tag">Our Impact</p>
-                <h2 class="section-title">Numbers That <span class="gradient-text">Matter</span></h2>
-            </div>
-            <div class="stats-grid">
-                <div class="stat-card scroll-animate">
-                    <div class="stat-number" data-target="500">0</div>
-                    <div class="stat-label">Students Reached</div>
-                </div>
-                <div class="stat-card scroll-animate">
-                    <div class="stat-number" data-target="50">0</div>
-                    <div class="stat-label">Workshops Held</div>
-                </div>
-                <div class="stat-card scroll-animate">
-                    <div class="stat-number" data-target="15">0</div>
-                    <div class="stat-label">Communities Served</div>
-                </div>
-                <div class="stat-card scroll-animate">
-                    <div class="stat-number" data-target="100">0</div>
-                    <div class="stat-label">Volunteer Hours</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!-- PROGRAMS SECTION -->
-    <!-- ============================================ -->
-    <section class="section programs-section" id="programs">
-        <div class="container">
-            <div class="section-header scroll-animate">
-                <p class="section-tag">What We Do</p>
-                <h2 class="section-title">Our <span class="gradient-text">Programs</span></h2>
-            </div>
-            <div class="programs-grid">
-                <div class="program-card scroll-animate">
-                    <div class="program-image">
-                        <!-- PLACEHOLDER: Replace with tutoring program image -->
-                        <div class="placeholder-img">📚 Tutoring Image</div>
-                    </div>
-                    <div class="program-content">
-                        <span class="program-badge">Core Program</span>
-                        <h3>Free STEM Tutoring</h3>
-                        <p>One-on-one and group tutoring sessions in math, science, and technology for students of all levels. Our trained tutors make complex concepts simple and fun.</p>
-                        <a href="tutoring.html" class="btn btn-small">Learn More →</a>
-                    </div>
-                </div>
-                <div class="program-card scroll-animate">
-                    <div class="program-image">
-                        <!-- PLACEHOLDER: Replace with workshop image -->
-                        <div class="placeholder-img">🧪 Workshop Image</div>
-                    </div>
-                    <div class="program-content">
-                        <span class="program-badge">Interactive</span>
-                        <h3>STEM Workshops</h3>
-                        <p>Engaging, hands-on workshops covering robotics, coding, environmental science, and more. Designed to ignite passion and build practical skills.</p>
-                        <a href="#workshops" class="btn btn-small">View Workshops →</a>
-                    </div>
-                </div>
-                <div class="program-card scroll-animate">
-                    <div class="program-image">
-                        <!-- PLACEHOLDER: Replace with community outreach image -->
-                        <div class="placeholder-img">🤝 Outreach Image</div>
-                    </div>
-                    <div class="program-content">
-                        <span class="program-badge">Outreach</span>
-                        <h3>Community Partnerships</h3>
-                        <p>We collaborate with local schools, libraries, and community centers to bring STEM education directly to neighborhoods that need it most.</p>
-                        <a href="about.html" class="btn btn-small">About Us →</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!-- WORKSHOPS SECTION -->
-    <!-- ============================================ -->
-    <section class="section workshops-section" id="workshops">
-        <div class="container">
-            <div class="section-header scroll-animate">
-                <p class="section-tag">Events</p>
-                <h2 class="section-title">Workshops & <span class="gradient-text">Events</span></h2>
-                <p class="section-subtitle">Past highlights and upcoming opportunities to learn, build, and explore.</p>
-            </div>
-            <div class="workshops-grid">
-                <!-- Workshop Card 1 — PLACEHOLDER: Edit details as needed -->
-                <div class="workshop-card scroll-animate">
-                    <div class="workshop-image">
-                        <div class="placeholder-img">🤖 Robotics Workshop Photo</div>
-                        <span class="workshop-status status-past">Past Event</span>
-                    </div>
-                    <div class="workshop-content">
-                        <div class="workshop-date">📅 January 2026</div>
-                        <h3>Introduction to Robotics</h3>
-                        <p>Students built and programmed their first robots using Arduino kits. A hands-on introduction to engineering and coding fundamentals.</p>
-                    </div>
-                </div>
-                <!-- Workshop Card 2 — PLACEHOLDER -->
-                <div class="workshop-card scroll-animate">
-                    <div class="workshop-image">
-                        <div class="placeholder-img">💻 Coding Workshop Photo</div>
-                        <span class="workshop-status status-past">Past Event</span>
-                    </div>
-                    <div class="workshop-content">
-                        <div class="workshop-date">📅 February 2026</div>
-                        <h3>Code Your First Website</h3>
-                        <p>A beginner-friendly workshop where students learned HTML, CSS, and JavaScript basics by building their own personal websites.</p>
-                    </div>
-                </div>
-                <!-- Workshop Card 3 — PLACEHOLDER -->
-                <div class="workshop-card scroll-animate">
-                    <div class="workshop-image">
-                        <div class="placeholder-img">🌱 Env Science Photo</div>
-                        <span class="workshop-status status-upcoming">Upcoming</span>
-                    </div>
-                    <div class="workshop-content">
-                        <div class="workshop-date">📅 April 2026</div>
-                        <h3>Environmental Science Lab</h3>
-                        <p>Explore water quality testing, soil analysis, and sustainability concepts through interactive experiments. Open to all ages!</p>
-                    </div>
-                </div>
-                <!-- Workshop Card 4 — PLACEHOLDER -->
-                <div class="workshop-card scroll-animate">
-                    <div class="workshop-image">
-                        <div class="placeholder-img">🧬 Biotech Workshop Photo</div>
-                        <span class="workshop-status status-upcoming">Upcoming</span>
-                    </div>
-                    <div class="workshop-content">
-                        <div class="workshop-date">📅 May 2026</div>
-                        <h3>Intro to Biotechnology</h3>
-                        <p>Discover the world of biotech — from DNA extraction to genetic engineering concepts. A fascinating look at the future of science.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!-- GET INVOLVED / CTA SECTION -->
-    <!-- ============================================ -->
-    <section class="section cta-section" id="get-involved">
-        <div class="container">
-            <div class="section-header scroll-animate">
-                <p class="section-tag">Join Us</p>
-                <h2 class="section-title">Get <span class="gradient-text">Involved</span></h2>
-                <p class="section-subtitle">Whether you want to volunteer, donate, or spread the word — every action makes a difference.</p>
-            </div>
-            <div class="cta-grid">
-                <div class="cta-card scroll-animate">
-                    <div class="cta-icon">🙋</div>
-                    <h3>Volunteer</h3>
-                    <p>Join our team of passionate volunteers. Tutor students, help organize workshops, or contribute your unique skills to our mission.</p>
-                    <a href="opportunities.html" class="btn btn-primary">Volunteer Now</a>
-                </div>
-                <div class="cta-card scroll-animate">
-                    <div class="cta-icon">💜</div>
-                    <h3>Donate</h3>
-                    <p>Your generous contributions help us provide free resources, workshop materials, and expand our reach to more communities.</p>
-                    <a href="contact.html" class="btn btn-secondary">Support Us</a>
-                </div>
-                <div class="cta-card scroll-animate">
-                    <div class="cta-icon">📢</div>
-                    <h3>Spread the Word</h3>
-                    <p>Follow us on social media, share our mission with your network, and help us reach more students who could benefit from our programs.</p>
-                    <a href="contact.html" class="btn btn-outline">Connect</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!-- FOOTER -->
-    <!-- ============================================ -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="index.html" class="footer-logo">Wonder<span>STEM</span>ful</a>
-                    <p>Inspiring the next generation of STEM leaders through accessible education, hands-on learning, and community impact.</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="tutoring.html">Tutoring</a></li>
-                        <li><a href="gallery.html">Gallery</a></li>
-                        <li><a href="opportunities.html">Opportunities</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-social">
-                    <h4>Connect With Us</h4>
-                    <div class="social-icons">
-                        <!-- PLACEHOLDER: Replace # with your actual social media URLs -->
-                        <a href="#" class="social-icon" aria-label="Instagram" title="Instagram">
-                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-                        </a>
-                        <a href="#" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                        </a>
-                        <a href="mailto:contact@wonderstemful.com" class="social-icon" aria-label="Email" title="Email">
-                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 WonderSTEMful. All rights reserved. Built with 💜 for STEM education.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- ============================================ -->
-    <!-- SCROLL TO TOP BUTTON -->
-    <!-- ============================================ -->
-    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
-
-    <!-- ============================================ -->
-    <!-- CHATBOT WIDGET -->
-    <!-- ============================================ -->
-    <div class="chatbot-wrapper" id="chatbot">
-        <!-- Chat Toggle Button -->
-        <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat assistant">
-            <span class="chatbot-toggle-icon chat-icon">💬</span>
-            <span class="chatbot-toggle-icon close-icon">✕</span>
-        </button>
-        <!-- Chat Window -->
-        <div class="chatbot-window" id="chatbotWindow">
-            <div class="chatbot-header">
-                <div class="chatbot-header-info">
-                    <div class="chatbot-avatar">🤖</div>
-                    <div>
-                        <div class="chatbot-name">WonderSTEMful Assistant</div>
-                        <div class="chatbot-status">Online — Ask me anything!</div>
-                    </div>
-                </div>
-                <button class="chatbot-close" id="chatbotClose" aria-label="Close chat">✕</button>
-            </div>
-            <div class="chatbot-messages" id="chatbotMessages">
-                <!-- Messages will be injected by JS -->
-            </div>
-            <div class="chatbot-quick-replies" id="chatbotQuickReplies">
-                <!-- Quick reply buttons injected by JS -->
-            </div>
-            <div class="chatbot-input-area">
-                <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Type a message..." autocomplete="off">
-                <button class="chatbot-send" id="chatbotSend" aria-label="Send message">➤</button>
-            </div>
-        </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="note">started by students in 2025</p>
+      <h1>Free STEM help for kids, taught by students.</h1>
+      <p class="lede">WonderStemFul runs free tutoring and hands-on workshops across Georgia, so curious kids can ask big questions and work through them with confidence.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdzfUnLwdGNwMwMUDQle2jUXabBHv7ZwiOeSJ9coeZ4Rs2nRw/viewform?usp=header" target="_blank" rel="noopener">Request a tutor</a>
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdUWpw2Y6Tm9k28DlB5XE5NNJ4gRJTBZr2QH5isFnsS5dhV_Q/viewform" target="_blank" rel="noopener">Become a tutor</a>
+      </div>
     </div>
+    <div class="collage">
+      <figure class="taped c1"><img src="assets/img/bake-sale-booth.jpg" alt="Two WonderStemFul members at their bake sale booth" width="487" height="422"><figcaption>bake sale day!</figcaption></figure>
+      <svg class="doodle" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M8 70 C 30 20, 70 10, 104 34"/><path d="M90 22 L106 35 L88 44"/></svg>
+      <figure class="taped c2"><img src="assets/img/flyer.jpg" alt="WonderStemFul flyer reading Empowering Youth in STEM, with lightbulb signs" width="487" height="362"><figcaption>our flyer &amp; lightbulb signs</figcaption></figure>
+    </div>
+  </div>
+</section>
 
-    <!-- Scripts -->
-    <script src="script.js"></script>
+<section class="block" id="start">
+  <div class="wrap">
+    <div class="block-head">
+      <h2>Two ways to start</h2>
+      <p>Both are free. Each sign-up takes about two minutes.</p>
+    </div>
+    <div class="paths">
+      <div class="path path-learn">
+        <p class="note">for kids &amp; families</p>
+        <h3>Get a free tutor</h3>
+        <p>Tell us the subject and grade, and we'll match you with a WonderStemFul tutor within a few days. Math, science, and coding are all on the table.</p>
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdzfUnLwdGNwMwMUDQle2jUXabBHv7ZwiOeSJ9coeZ4Rs2nRw/viewform?usp=header" target="_blank" rel="noopener">Request a tutor</a>
+      </div>
+      <div class="path path-teach">
+        <p class="note">for high schoolers</p>
+        <h3>Tutor with us</h3>
+        <p>Share what you're good at with younger students. You'll earn volunteer hours and help someone finally get the thing that wasn't clicking.</p>
+        <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdUWpw2Y6Tm9k28DlB5XE5NNJ4gRJTBZr2QH5isFnsS5dhV_Q/viewform" target="_blank" rel="noopener">Apply to tutor</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="block-head"><h2>What we do</h2></div>
+    <div class="ruled">
+      <div class="ruled-row">
+        <h3>Tutoring</h3>
+        <div><p>One-on-one help in math, science, and coding from high school students who remember exactly where they got stuck too.</p><p><a href="tutoring.html">How tutoring works</a></p></div>
+      </div>
+      <div class="ruled-row">
+        <h3>Workshops &amp; STEM nights</h3>
+        <div><p>We bring hands-on stations to schools, like our STEM Night at Brookwood Elementary, where kids try experiments instead of just reading about them.</p><p><a href="opportunities.html">Volunteer at the next one</a></p></div>
+      </div>
+      <div class="ruled-row">
+        <h3>STEM Saturdays</h3>
+        <div><p>Every week on Instagram we explain one STEM idea in plain language, then wrap it up on Summary Sunday.</p><p><a href="https://www.instagram.com/wonder_stem_ful/" target="_blank" rel="noopener">Follow @wonder_stem_ful</a></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="block-head">
+      <h2>The students behind it</h2>
+      <p>WonderStemFul is run entirely by high schoolers. <a href="about.html">Read our story</a></p>
+    </div>
+    <div class="team">
+      <figure class="taped"><img src="assets/img/team-arshia_bajaj.jpg" alt="Arshia Bajaj" loading="lazy"><figcaption>Arshia Bajaj<span>Founder &amp; President</span></figcaption></figure>
+      <figure class="taped"><img src="assets/img/team-akshata_joshi.jpg" alt="Akshata Joshi" loading="lazy"><figcaption>Akshata Joshi</figcaption></figure>
+      <figure class="taped"><img src="assets/img/team-akshay_devarakonda.jpg" alt="Akshay Devarakonda" loading="lazy"><figcaption>Akshay Devarakonda</figcaption></figure>
+      <figure class="taped"><img src="assets/img/team-anvitha_katta.jpg" alt="Anvitha Katta" loading="lazy"><figcaption>Anvitha Katta</figcaption></figure>
+      <figure class="taped"><img src="assets/img/team-abigail_joshua-sunderraraj.jpg" alt="Abigail Joshua-Sunderraraj" loading="lazy"><figcaption>Abigail Joshua-Sunderraraj</figcaption></figure>
+      <figure class="taped"><img src="assets/img/team-katie_ceruto.jpg" alt="Katie Ceruto" loading="lazy"><figcaption>Katie Ceruto</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="strip">
+      <div>
+        <h2>Bring WonderStemFul to your school</h2>
+        <p>Teachers, librarians, and PTA leaders: we'll plan a STEM night or workshop with you.</p>
+      </div>
+      <div class="btn-row"><a class="btn btn-primary" href="contact.html">Contact us</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/img/logo.jpg" alt="" width="44" height="44">WonderStemFul</a>
+        <p class="tagline">Infinite STEM, boundless wonder.</p>
+        <p>A student-led STEM nonprofit in Georgia, founded in 2025.</p>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tutoring.html">Tutoring</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="opportunities.html">Volunteer</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Reach us</h2>
+        <ul>
+          <li><a href="mailto:contact.wonderstemful@gmail.com">contact.wonderstemful@gmail.com</a></li>
+          <li><a href="tel:+12052238228">205-223-8228</a></li>
+          <li><a href="https://www.instagram.com/wonder_stem_ful/" target="_blank" rel="noopener">Instagram: @wonder_stem_ful</a></li>
+          <li><a href="assets/brochure.pdf">Download our brochure (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-base">&copy; <span data-year>2026</span> WonderStemFul</p>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>

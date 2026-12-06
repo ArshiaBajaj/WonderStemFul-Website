@@ -1,47 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>WonderStemFul | Gallery</title>
-  <link href="style.css" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | WonderStemFul</title>
+  <meta name="description" content="Photos from WonderStemFul events.">
+  <meta property="og:title" content="Gallery | WonderStemFul">
+  <meta property="og:description" content="Photos from WonderStemFul events.">
+  <meta property="og:image" content="https://wonderstemful.com/assets/img/bake-sale-booth.jpg">
+  <meta name="theme-color" content="#2A1650">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Kalam&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-wrap">
-      <a class="brand" href="index.html">
-        <img class="logo-img" src="assets/logo.png" alt="WonderStemFul logo">
-        <span class="logo-text">WonderStemFul</span>
-      </a>
-  
-      <nav class="nav" aria-label="Primary">
-        <a href="index.html" class="active">Home</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html"><img src="assets/img/logo.jpg" alt="" width="44" height="44">WonderStemFul</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+        <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="tutoring.html">Tutoring</a>
-        <a href="opportunities.html">Opportunities</a>
-        <a href="gallery.html">Gallery</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="opportunities.html">Volunteer</a>
         <a href="contact.html">Contact</a>
-      </nav>
+        <a class="btn btn-primary" href="tutoring.html">Get a tutor</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="wrap">
+    <p class="note">pinned to the notebook</p>
+    <h1>Moments from our events</h1>
+    <p class="lede">Tap any photo to see it bigger. More go up on <a href="https://www.instagram.com/wonder_stem_ful/" target="_blank" rel="noopener">Instagram</a> every week.</p>
+  </div>
+</section>
+<section class="block" style="padding-top:24px">
+  <div class="wrap">
+    <div class="gallery">
+      <figure class="taped"><button type="button" data-full="assets/img/bake-sale-booth.jpg" data-caption="Our bake sale booth" aria-label="Enlarge photo: Our bake sale booth"><img src="assets/img/bake-sale-booth.jpg" alt="Our bake sale booth" loading="lazy"></button><figcaption>our bake sale booth</figcaption></figure>
+      <figure class="taped"><button type="button" data-full="assets/img/flyer.jpg" data-caption="Flyers and lightbulb signs" aria-label="Enlarge photo: Flyers and lightbulb signs"><img src="assets/img/flyer.jpg" alt="Flyers and lightbulb signs" loading="lazy"></button><figcaption>flyers and lightbulb signs</figcaption></figure>
+      <figure class="taped"><button type="button" data-full="assets/img/bake-sale-banner.jpg" data-caption="The hand-painted bake sale banner" aria-label="Enlarge photo: The hand-painted bake sale banner"><img src="assets/img/bake-sale-banner.jpg" alt="The hand-painted bake sale banner" loading="lazy"></button><figcaption>the hand-painted bake sale banner</figcaption></figure>
+      <figure class="taped"><button type="button" data-full="assets/img/cookies.jpg" data-caption="Cookies for the bake sale" aria-label="Enlarge photo: Cookies for the bake sale"><img src="assets/img/cookies.jpg" alt="Cookies for the bake sale" loading="lazy"></button><figcaption>cookies for the bake sale</figcaption></figure>
+      <figure class="taped"><button type="button" data-full="assets/img/bake-sale-table.jpg" data-caption="Setting up the bake sale table" aria-label="Enlarge photo: Setting up the bake sale table"><img src="assets/img/bake-sale-table.jpg" alt="Setting up the bake sale table" loading="lazy"></button><figcaption>setting up the bake sale table</figcaption></figure>
     </div>
-  </header>
-  
-
-  <main class="container section">
-    <h1>Gallery</h1>
-    <div style="display:grid;gap:12px;grid-template-columns:repeat(3,1fr)">
-      <img class="card" src="assets/gallery/photo1.jpg" alt="Workshop activity">
-      <img class="card" src="assets/gallery/photo2.jpg" alt="Coding help">
-      <img class="card" src="assets/gallery/photo3.jpg" alt="Science demo">
+  </div>
+</section>
+<dialog class="lightbox" aria-label="Photo">
+  <button class="close" type="button">Close</button>
+  <img src="" alt="">
+  <p></p>
+</dialog>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/img/logo.jpg" alt="" width="44" height="44">WonderStemFul</a>
+        <p class="tagline">Infinite STEM, boundless wonder.</p>
+        <p>A student-led STEM nonprofit in Georgia, founded in 2025.</p>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="tutoring.html">Tutoring</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="opportunities.html">Volunteer</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Reach us</h2>
+        <ul>
+          <li><a href="mailto:contact.wonderstemful@gmail.com">contact.wonderstemful@gmail.com</a></li>
+          <li><a href="tel:+12052238228">205-223-8228</a></li>
+          <li><a href="https://www.instagram.com/wonder_stem_ful/" target="_blank" rel="noopener">Instagram: @wonder_stem_ful</a></li>
+          <li><a href="assets/brochure.pdf">Download our brochure (PDF)</a></li>
+        </ul>
+      </div>
     </div>
-  </main>
-
-  <footer class="site-footer"><div class="container">© <span id="year"></span> WonderStemFul</div></footer>
-  <script>
-    document.getElementById('year').textContent=new Date().getFullYear();
-    const btn=document.querySelector('.menu-toggle'), nav=document.getElementById('nav');
-    btn?.addEventListener('click',()=>{ const open=nav.classList.toggle('open'); btn.setAttribute('aria-expanded', String(open)); });
-  </script>
-  <script> window.addEventListener('DOMContentLoaded', () => { const btn = document.querySelector('.menu-toggle'); const nav = document.getElementById('nav'); if (!btn || !nav) return; btn.addEventListener('click', () => { const open = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', String(open)); }); }); </script>
+    <p class="footer-base">&copy; <span data-year>2026</span> WonderStemFul</p>
+  </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
